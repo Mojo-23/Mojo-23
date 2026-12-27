@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="190" viewBox="0 0 290 190"><style>.b{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.f{animation:fl 3s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-4px)}}
+.p{animation:pu 2s ease-in-out infinite}@keyframes pu{50%{opacity:.3}}
+
+.run{animation:run 5s linear infinite}@keyframes run{to{stroke-dashoffset:-100}}
+.tw{animation:pu 2.4s ease-in-out infinite}
+.ty{animation:ty 6s steps(30) infinite}@keyframes ty{0%{width:0}35%,95%{width:330px}100%{width:0}}
+.st{animation:st 2.4s ease-out infinite}@keyframes st{0%{transform:translateY(4px);opacity:0}40%{opacity:.8}100%{transform:translateY(-14px);opacity:0}}
+.code{animation:code 4s steps(8) infinite}@keyframes code{to{transform:translateY(-64px)}}
+.wv{animation:wv 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}@keyframes wv{50%{transform:rotate(24deg)}}
+.lift{animation:lift 1.6s ease-in-out infinite}@keyframes lift{50%{transform:translateY(-30px)}}
+.dr{animation:dr 4s ease-in-out infinite}@keyframes dr{0%{stroke-dashoffset:100}60%,100%{stroke-dashoffset:0}}
+.sl{animation:sl 3.2s ease-in-out infinite}@keyframes sl{50%{transform:translateX(96px)}}
+.ap{animation:ap 4s ease-in-out infinite}@keyframes ap{0%{opacity:0}20%,90%{opacity:1}}
+.fly{animation:fly 14s linear infinite}@keyframes fly{from{transform:translateX(-30px)}to{transform:translateX(330px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="288" height="188" rx="14" fill="#121736" stroke="#2c3566"/><text x="20" y="32" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="600" fill="#5eead4" >GAME · LEARNING</text><text x="20" y="66" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#f1f3ff" >The Human Market</text><text x="20" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9aa4d1" >A multiplayer learning game</text><text x="20" y="117" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9aa4d1" >where you build yourself</text><text x="20" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#9aa4d1" >like a company.</text><text x="20" y="170" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="400" fill="#ffb86b" >in design</text><path d="M206 52l12-8 10 6 12-18 10 8 18-22" fill="none" stroke="#5eead4" stroke-width="3" pathLength="100" stroke-dasharray="100" class="dr"/><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#5eead4"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs><rect x="1" y="1" width="288" height="188" rx="14" fill="none" stroke="url(#g)" stroke-width="1.5" opacity=".6"/><rect x="1" y="1" width="288" height="188" rx="14" fill="none" stroke="url(#g)" stroke-width="3" pathLength="100" stroke-dasharray="14 86" class="run"/></svg>
