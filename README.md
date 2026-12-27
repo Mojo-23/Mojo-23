@@ -1,31 +1,15 @@
-<p align="center">
-  <a href="https://miras-software.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img alt="Currently building MIRAS" src="assets/banner-dark.svg" width="98%"></picture></a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img alt="Mothana Al-Quraan. Robotics engineer, building from Amman." src="assets/hero-light.svg" width="100%"></picture>
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img alt="Mothana Al-Quraan, Robotics Engineer and Founder of MIRAS" src="assets/hero-dark.svg" width="98%"></picture>
-</p>
+### Building
 
-<p align="center">
-  <a href="https://miras-software.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img alt="MIRAS" src="assets/project-1-dark.svg" width="31.5%"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"><img alt="The Human Market" src="assets/project-2-dark.svg" width="31.5%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img alt="A dedicated hackathon platform" src="assets/project-3-dark.svg" width="31.5%"></picture>
-</p>
+<a href="https://miras-software.com"><img alt="MIRAS: software and engineering solutions for enterprises and government, from Jordan." src="assets/miras.svg" width="100%"></a>
+<img alt="The Human Market: a multiplayer learning game where you build yourself like a company." src="assets/market.svg" width="49.9%"><img alt="Hackathon platform: one place to run a hackathon, from first registration to final result." src="assets/hackathon.svg" width="49.9%">
 
-### 42 Projects
+### 42 Amman
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ft-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ft-1-light.svg"><img alt="Libft" src="assets/ft-1-dark.svg" width="31.5%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ft-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ft-2-light.svg"><img alt="get_next_line" src="assets/ft-2-dark.svg" width="31.5%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ft-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ft-3-light.svg"><img alt="push_swap" src="assets/ft-3-dark.svg" width="31.5%"></picture>
-</p>
+<a href="https://github.com/Mojo-23/Libft_final"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/libft-dark.svg"><img alt="Libft: my own C library, rebuilt by hand." src="assets/libft-light.svg" width="49.9%"></picture></a><a href="https://github.com/Mojo-23/printF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/printf-dark.svg"><img alt="ft_printf: printf, written from scratch." src="assets/printf-light.svg" width="49.9%"></picture></a>
+<a href="https://github.com/Mojo-23/get_next_line"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gnl-dark.svg"><img alt="get_next_line: reads any file, one line per call." src="assets/gnl-light.svg" width="49.9%"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pushswap-dark.svg"><img alt="push_swap: two stacks, sorted in the fewest moves. Team project." src="assets/pushswap-light.svg" width="49.9%"></picture>
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/highlights-light.svg"><img alt="Highlights" src="assets/highlights-dark.svg" width="54%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/leveling-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/leveling-light.svg"><img alt="Currently leveling up" src="assets/leveling-dark.svg" width="43%"></picture>
-</p>
+### Background
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/offclock-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/offclock-light.svg"><img alt="Off the clock" src="assets/offclock-dark.svg" width="98%"></picture>
-</p>
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/background-dark.svg"><img alt="Founder of AstraRise AI (acquired). Former vice president of the ASU AI Club. Internships in security, software, embedded and AI. Studying computer science at ASU." src="assets/background-light.svg" width="100%"></picture>
